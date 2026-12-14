@@ -3,15 +3,22 @@
 🎓 Estudante de **Engenharia de Software** na Estácio
 🚀 Rumo a **Desenvolvedor Full Stack**
 
-## 🌱 Atualmente aprendendo
+## 🌱 Minha base atual
 
 - HTML5 e CSS3
 - Linguagem C
 - Git e GitHub
 
+## 💻 Projetos
+
+- [html5-css3](https://github.com/thalyswillian/html5-css3) — exercícios e desafios de HTML5 e CSS3
+- [projeto-site](https://github.com/thalyswillian/projeto-site) — site criado no curso de Git e GitHub, publicado em [thalyswillian.github.io/projeto-site](https://thalyswillian.github.io/projeto-site/)
+- [logica-de-programacao-em-c](https://github.com/thalyswillian/logica-de-programacao-em-c) — exercícios de lógica de programação em C
+
 ## 🎯 Próximos passos
 
 - JavaScript
+- React
 - Node.js
 - Java
 
