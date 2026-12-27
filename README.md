@@ -13,6 +13,8 @@
 ## 💻 Projetos
 
 - [FinTrack](https://github.com/Projeta-Dev/equipe1-sistema-financeiro) — aplicativo de finanças pessoais em equipe (projeto em andamento, atuo no front-end)
+- [calculadora-imc](https://github.com/thalyswillian/calculadora-imc) — calculadora de IMC com classificação nas faixas, feita com HTML, CSS e JavaScript, publicada em [thalyswillian.github.io/calculadora-imc](https://thalyswillian.github.io/calculadora-imc/)
+- [calculadora-gorjeta](https://github.com/thalyswillian/calculadora-gorjeta) — calculadora de gorjeta feita com HTML, CSS e JavaScript, com resultado formatado em reais
 - [estudos-javascript](https://github.com/thalyswillian/estudos-javascript) — exercícios e anotações dos meus estudos de JavaScript
 - [html5-css3](https://github.com/thalyswillian/html5-css3) — exercícios e desafios de HTML5 e CSS3
 - [projeto-site](https://github.com/thalyswillian/projeto-site) — site criado no curso de Git e GitHub, publicado em [thalyswillian.github.io/projeto-site](https://thalyswillian.github.io/projeto-site/)
