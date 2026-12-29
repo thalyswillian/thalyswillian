@@ -38,6 +38,7 @@
 ## 📫 Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalys-willian-de-assis-braga-57b627237)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thalyswillian.dev)
 
 ---
 🎓 Também sou graduado em **Logística** (Anhanguera)
